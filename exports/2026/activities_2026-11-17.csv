@@ -1,0 +1,2 @@
+source,ref_id,escola,turma,participante_hash,participante_tipo,pontos,acertos,total,tempo_seg,status,occurred_at
+jogos,d879b991-f6bc-40cc-9dd6-1fa4f4de421f,Escola A,702,b6e8eae2ea2a010f3ad2d8a92821376071037a6cbc6c2f62ade196864c4ecc42,aluno,15000,1,,0,finalizado,2026-11-17 08:22:39.750766-03
