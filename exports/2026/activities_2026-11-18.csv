@@ -1,0 +1,6 @@
+source,ref_id,escola,turma,participante_hash,participante_tipo,pontos,acertos,total,tempo_seg,status,occurred_at
+jogos,c6b6782a-b377-4d05-b1ea-9e80d1e73f6e,Escola A,706,950be96c06694b3855c9b6af054ae9431eae819d60f8a22b589ef5e34ca2a07a,aluno,0,0,,0,em_andamento,2026-11-17 22:59:58.886748-03
+jogos,3f2137d2-e087-41ec-b550-eb65a0cc4332,Escola A,706,950be96c06694b3855c9b6af054ae9431eae819d60f8a22b589ef5e34ca2a07a,aluno,500,10,,565,finalizado,2026-11-17 23:00:24.543836-03
+jogos,90de2eb3-0a77-4c85-a07a-2913a9dd11c7,Escola A,706,950be96c06694b3855c9b6af054ae9431eae819d60f8a22b589ef5e34ca2a07a,aluno,0,0,,0,em_andamento,2026-11-17 23:01:36.899406-03
+jogos,75d7fd4a-c3c3-42e8-8c0e-3ab4fdd9acb3,Escola A,706,950be96c06694b3855c9b6af054ae9431eae819d60f8a22b589ef5e34ca2a07a,aluno,0,0,,0,em_andamento,2026-11-17 23:05:04.839956-03
+jogos,6a03189f-3e68-455b-a696-c8468d2fcfbb,Escola A,706,950be96c06694b3855c9b6af054ae9431eae819d60f8a22b589ef5e34ca2a07a,aluno,0,0,,5,finalizado,2026-11-17 23:05:37.011654-03
